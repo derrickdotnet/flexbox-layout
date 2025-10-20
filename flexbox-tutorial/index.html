@@ -1,0 +1,96 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./reset.css" type="stylesheet">
+    <style>
+        :root{
+            --primary-color:green;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            border: 2px dashed #005596;
+        }
+        .container{
+            display:flex;
+            border:solid 2px black;
+            height: 20rem;
+            margin-bottom: 2.5rem;
+        }
+        .box{
+            background-color: #76b5c5;
+            bottom: 2px solid #444;
+            color: white;
+            padding:1.5rem;
+            font-size: 1.2rem;
+            text-align: center;
+            margin: 0.5rem;
+        }
+        h2, h3{
+            margin-top: 2.5rem;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flexbox CSS Tutorial</h1>
+    <h2>1. Basic Flexbox Container</h2>
+        <div class="container">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+    
+    <h2>2. Flex Direction</h2>
+        <div class="container" style="flex-direction: column;">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+    
+    <h2>3. Justify Content</h2>
+        <div class="container" style="justify-content: space-between">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+    
+    <h2>4. Align Items</h2>
+        <div class="container" style="align-items: center;">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+    
+    <h2>5. Flex Wrap</h2>
+        <div class="container" style="flex-wrap: wrap;">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+   
+    <h2>6. Align Content</h2>
+        <div class="container" style="flex-wrap: wrap; align-content: space-between;">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+    
+    <h2>7. Flex Grow, Shrink, and Basis</h2>
+        <div class="container">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+    
+    <h2>8. Order</h2>
+        <div class="container">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+    
+</body>
+</html>
